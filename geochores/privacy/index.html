@@ -31,16 +31,21 @@
     <article class="article">
       <div class="eyebrow">Your family’s information</div>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 18 September 2026</p>
+      <p class="updated">Last updated: 29 December 2026</p>
       <p>GeoChores is developed and operated by David Pritchard. It helps a parent or guardian create family routines, pair a child’s device, review routine progress and manage selected app restrictions.</p>
 
       <h2>Information GeoChores stores</h2>
       <p>GeoChores stores the parent’s email address for authentication. It also stores information entered or created by the family, including parent, child and household names; household membership; routine and chore names; schedules, timers and completion status; lock commands and reasons; pairing records; help requests and acknowledgements; approval and retry feedback; activity records; and recent device-contact times.</p>
-      <p>The service also stores account and household identifiers and notification tokens for parent and child devices. These are used to keep the correct family accounts connected and deliver parent-requested notifications.</p>
+      <p>The service also stores account and household identifiers and notification tokens for parent and child devices. These are used to keep the correct family accounts connected and deliver notifications about family requests, decisions and reminders.</p>
 
       <h2>Information that remains on the child device</h2>
       <p>The precise home coordinate used for arrival monitoring is handled on the child device and is not uploaded to the GeoChores cloud database. The app may synchronise the resulting routine state or device-contact time, but not a location history.</p>
-      <p>Apple’s Family Controls framework represents selected apps, categories and websites with privacy-preserving tokens. GeoChores keeps the selection on the child device so it can apply Apple’s restrictions; the parent device does not receive a readable list of the child’s installed or selected apps.</p>
+
+      <h2>App selection, time limits and approvals</h2>
+      <p>Apple represents each selected app with a private identifier called a token. Apple can display an app's name and icon on a compatible family device. GeoChores does not automatically collect a list of installed apps or upload an app usage history.</p>
+      <p>The parent PIN and the child's approved app list stay on the child device. A parent can choose to share selected apps with the family or add new approvals to an existing shared list. GeoChores stores the selected tokens, count and update time in Firebase. Parents can remove the list. Removing the list does not remove separate limits or approvals.</p>
+      <p>When you set an App time limit, Firebase stores its settings, any label you enter and, for apps picked on the parent device, the selected tokens. The family record also includes time requests and decisions, point balances, redemptions and extra minutes. Limits selected only on the child device keep their app choices there unless shared separately.</p>
+      <p>When a child asks to use an app, GeoChores sends that app’s token, a request identifier and the time to Firebase. The paired child and verified parents in their household can access that request. The request records the decision and sync status. The token is removed from the request when it is cancelled, declined or the device acknowledges the decision. A copy can remain in an independently saved limit or shared list. A notification and activity record can include the child identifier, event type and time. App names and tokens are excluded from the alert.</p>
 
       <h2>Photo evidence</h2>
       <p>When a child submits photo evidence for a routine task or shared reward chore in a connected household, GeoChores uploads the photo to private Firebase Cloud Storage. A reference in the household record lets an authorised parent view it and review the task. Access is restricted to authorised parents in the household and the child who submitted the photo.</p>
@@ -64,7 +69,7 @@
       <div class="notice">Do not enter precise addresses into chore names, lock reasons or other free-text fields. Use the child’s first name or a nickname where practical.</div>
 
       <h2>Retention, deletion and choices</h2>
-      <p>Cloud information is retained while it is needed to operate the account and household. A parent can delete a paired child from GeoChores settings, which removes that child’s pairing, cloud routine state, lock state, progress history, help requests, notification records, cloud photos, device status and child authentication account. Some short-lived technical records may remain temporarily in backups or service logs.</p>
+      <p>Cloud information is retained while it is needed to operate the account and household. A parent can delete a paired child from GeoChores settings, which removes that child’s pairing, cloud routine state, lock state, progress history, help requests, App time settings, shared app selections, app requests, notification records, cloud photos, device status and child authentication account. Some short-lived technical records may remain temporarily in backups or service logs.</p>
       <p>A parent can request deletion of their account from GeoChores settings. If another parent remains, that parent keeps the household; if the final parent is deleted, the household and its child accounts and data are deleted too. For deletion help, or to ask for access or correction, email <a href="mailto:depritchard.apps@gmail.com">depritchard.apps@gmail.com</a> from the parent account’s registered email address.</p>
       <p>Location, notification and Family Controls permission can be changed in iOS Settings. Revoking a permission may prevent the related GeoChores feature from working. Photos and app-selection data stored only on a device are removed when the app’s local data is removed, subject to iOS behaviour. Cloud routine and reward-chore photos are not removed merely by deleting the app from a device.</p>
 
