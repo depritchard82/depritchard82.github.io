@@ -31,7 +31,7 @@
     <article class="article">
       <div class="eyebrow">Your family’s information</div>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 29 December 2026</p>
+      <p class="updated">Last updated: 2 January 2027</p>
       <p>GeoChores is developed and operated by David Pritchard. It helps a parent or guardian create family routines, pair a child’s device, review routine progress and manage selected app restrictions.</p>
 
       <h2>Information GeoChores stores</h2>
@@ -41,7 +41,14 @@
       <h2>Information that remains on the child device</h2>
       <p>The precise home coordinate used for arrival monitoring is handled on the child device and is not uploaded to the GeoChores cloud database. The app may synchronise the resulting routine state or device-contact time, but not a location history.</p>
 
-      <h2>App selection, time limits and approvals</h2>
+      <h2 id="android">Android parental controls</h2>
+      <p>Only a parent or guardian may pair their own child’s phone for monitoring. Read the disclosure together before pairing. If you decline, GeoChores returns to setup. An ongoing notification identifies active parental controls on the child’s phone.</p>
+      <p><strong>What parents see.</strong> GeoChores uses Firebase to share routine progress, the device’s last contact, notification and app blocking status and the number of restricted apps with the household’s parents. Firebase also stores account and household identifiers, messaging tokens, settings for limits, labels you enter, extra time requests, decisions and points.</p>
+      <p><strong>App blocking and time limits.</strong> The optional GeoChores Accessibility service uses changes of the active window to identify the app in front and apply your rules. It cannot retrieve the contents of other apps’ windows. GeoChores uses the installed app list locally so you can choose apps. Android package selections, usage counters and the Parent PIN stay on the child phone.</p>
+      <p><strong>Coming Home.</strong> If you enable automatic arrivals, Google Play services uses precise location in the background to check when the phone leaves and returns to the saved home area, even with the screen locked. GeoChores keeps the area on the phone. The family may infer an arrival from the routine starting. You can use manual chores without location access.</p>
+      <p><strong>Pause or stop.</strong> Tap <strong>Pause</strong> on the child phone to stop new monitoring reports, blocking and automatic arrivals. Turning off the monitoring notification also interrupts these features. Earlier records remain visible and queued changes may still sync. You can remove the home area in setup and revoke location or Accessibility access in Android Settings. See <a href="../support/#android">Android setup and troubleshooting</a>.</p>
+
+      <h2>App selection, time limits and approvals on Apple devices</h2>
       <p>Apple represents each selected app with a private identifier called a token. Apple can display an app's name and icon on a compatible family device. GeoChores does not automatically collect a list of installed apps or upload an app usage history.</p>
       <p>The parent PIN and the child's approved app list stay on the child device. A parent can choose to share selected apps with the family or add new approvals to an existing shared list. GeoChores stores the selected tokens, count and update time in Firebase. Parents can remove the list. Removing the list does not remove separate limits or approvals.</p>
       <p>When you set an App time limit, Firebase stores its settings, any label you enter and, for apps picked on the parent device, the selected tokens. The family record also includes time requests and decisions, point balances, redemptions and extra minutes. Limits selected only on the child device keep their app choices there unless shared separately.</p>
@@ -53,7 +60,7 @@
       <p>Temporary local copies and provider backups or technical logs may remain for a limited period. Deleting the app does not delete cloud photos. Local demonstration data and some older versions may retain photos only on the device.</p>
 
       <h2>Subscriptions and purchases</h2>
-      <p>Apple processes subscription payments. GeoChores does not receive your payment card details. To verify purchases and maintain household subscription access, the app sends product and transaction identifiers and Apple purchase verification data to its Firebase backend. This information is associated with the parent account and household and is used for verification, subscription access, restoration and support.</p>
+      <p>Android users can access an existing household subscription. New purchases are currently unavailable on Android. Apple processes subscription payments on Apple devices. GeoChores does not receive your payment card details. To verify purchases and maintain household subscription access, the app sends product and transaction identifiers and Apple purchase verification data to its Firebase backend. This information is associated with the parent account and household and is used for verification, subscription access, restoration and support.</p>
       <p>Manage or cancel subscriptions in your Apple Account subscription settings. Deleting a GeoChores account does not cancel an Apple subscription. Prices, renewal terms and any eligible introductory offer are shown before purchase.</p>
 
       <h2>How information is used</h2>
@@ -61,17 +68,17 @@
       <p>GeoChores does not sell personal information, show third-party advertising or use family information for cross-app tracking.</p>
 
       <h2>Service providers and sharing</h2>
-      <p>Authentication, cloud database and private photo storage, server functions and push-notification delivery are provided using Google Firebase. Apple provides the operating-system services used for location, notifications and Family Controls. These providers process information as needed to deliver their services and apply their own security and privacy obligations.</p>
+      <p>Authentication, cloud database and private photo storage, server functions and push-notification delivery are provided using Google Firebase. On Android, Google Play services checks the home area for optional arrivals. On Apple devices, Apple provides the operating-system services used for location, notifications and Family Controls. These providers process information as needed to deliver their services and apply their own security and privacy obligations.</p>
       <p>Information may also be disclosed when required by law, to protect users or the service, or as part of a business transfer where appropriate protections continue to apply.</p>
 
       <h2>Children’s information and parental control</h2>
       <p>GeoChores is designed for setup and management by a parent or guardian. A child profile is paired to a parent-managed household and does not require the child to provide an email address. Parents and guardians should enter only the information needed to use the service and are responsible for supervising its use by children.</p>
       <div class="notice">Do not enter precise addresses into chore names, lock reasons or other free-text fields. Use the child’s first name or a nickname where practical.</div>
 
-      <h2>Retention, deletion and choices</h2>
+      <h2 id="deletion">Retention, deletion and choices</h2>
       <p>Cloud information is retained while it is needed to operate the account and household. A parent can delete a paired child from GeoChores settings, which removes that child’s pairing, cloud routine state, lock state, progress history, help requests, App time settings, shared app selections, app requests, notification records, cloud photos, device status and child authentication account. Some short-lived technical records may remain temporarily in backups or service logs.</p>
-      <p>A parent can request deletion of their account from GeoChores settings. If another parent remains, that parent keeps the household; if the final parent is deleted, the household and its child accounts and data are deleted too. For deletion help, or to ask for access or correction, email <a href="mailto:depritchard.apps@gmail.com">depritchard.apps@gmail.com</a> from the parent account’s registered email address.</p>
-      <p>Location, notification and Family Controls permission can be changed in iOS Settings. Revoking a permission may prevent the related GeoChores feature from working. Photos and app-selection data stored only on a device are removed when the app’s local data is removed, subject to iOS behaviour. Cloud routine and reward-chore photos are not removed merely by deleting the app from a device.</p>
+      <p>A parent can choose <strong>Parent settings → Delete my account</strong> or <a href="../support/#delete-account">request deletion without the app</a>. If another parent remains, that parent keeps the household; if the final parent is deleted, the household and its child accounts and data are deleted too. For deletion help, or to ask for access or correction, email <a href="mailto:depritchard.apps@gmail.com">depritchard.apps@gmail.com</a> from the parent account’s registered email address.</p>
+      <p>Location, notification and Family Controls permission can be changed in iOS Settings. Revoking a permission may prevent the related GeoChores feature from working. Photos and app-selection data stored only on a device are removed when the app’s local data is removed, subject to device settings and backups. Cloud routine and reward-chore photos are not removed merely by deleting the app from a device.</p>
 
       <h2>Security</h2>
       <p>GeoChores uses authenticated accounts, household access rules and platform security controls intended to restrict information to the correct household. Reasonable safeguards are used, but no online service can guarantee absolute security.</p>
@@ -87,6 +94,6 @@
     </article>
   </main>
 
-  <footer>© 2026 David Pritchard · GeoChores</footer>
+  <footer>© 2027 David Pritchard · GeoChores</footer>
 </body>
 </html>
